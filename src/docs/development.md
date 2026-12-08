@@ -35,8 +35,7 @@ the complete set of active rules, including the inherited ones, run
 
 The package lints itself with its own `configs.base.recommended`. The root
 `eslint.config.mjs` turns off `import-x/no-extraneous-dependencies` (the configs
-import peer and dev dependencies) and `import-x/no-useless-path-segments` (Node
-ESM resolves the exact file). Neither root config is published.
+import peer and dev dependencies). Neither root config is published.
 
 ## Verifying a change
 
